@@ -1,11 +1,11 @@
 # Djordje Radović
 
-**Full-Stack .NET Developer:** ASP.NET Core MVC, EF Core, SQL Server, Linux deployment
+**Full-Stack .NET Developer:** ASP.NET Core, Blazor, EF Core, SQL Server & PostgreSQL, Linux deployment
 Based in Bosnia and Herzegovina. Open to remote roles across the region.
 
 ---
 
-I build and maintain production line-of-business systems end to end: database design, backend, frontend, deployment, and the support calls afterwards. Most of my work runs at a public university in Bosnia, where I'm the only developer on staff, which means I own everything from EF Core migrations to systemd units and backup cron jobs.
+I build and maintain production line-of-business systems end to end: database design, backend, frontend, deployment, and the support calls afterwards. Most of my work runs at a public university in Bosnia, where I'm the only developer on staff, which means I own everything from EF Core migrations to systemd units, CI/CD pipelines and backup cron jobs.
 
 ---
 
@@ -15,6 +15,11 @@ I build and maintain production line-of-business systems end to end: database de
 Serves **2,500+ students and 380+ professors**, managing **22,000+ scheduled events**. Handles course scheduling, exam periods, room and instructor conflict detection, printable schedule views, and Google Calendar synchronization. Bilingual UI with a themeable design system.
 `ASP.NET Core MVC` `EF Core` `SQL Server` `JavaScript`
 Source code is owned by my employer. This repository contains architecture notes, screenshots, and a walkthrough video.
+
+**[IT Service Desk & Asset Management](https://github.com/djole994/IT-Service-Desk)**, QR-based service desk for a university faculty
+Staff scan the QR code on the wall and report a problem in **5–10 seconds, with no account or app**. Technicians work from a real-time dashboard, log phone calls in a few taps, and manage equipment, network-switch ports and IT storage in the same system. Abuse protection on the public form, optimistic concurrency, technician privacy by design, and deployments with automatic backup and rollback.
+`.NET 10` `Blazor` `EF Core` `PostgreSQL` `SignalR` `GitHub Actions`
+Production source is private. This repository contains architecture docs, screenshots, and anonymized code samples.
 
 **[DentalPay](https://github.com/djole994/DentalPay)**, billing and invoicing for a multi-chair dental clinic
 Processes **5,000+ invoices per year**. Insurance coverage rules, patient billing, reporting, and export pipelines to XML, TXT, and XLS for third-party systems.
@@ -36,9 +41,9 @@ Payroll and disbursement tracking with employment-status snapshotting, so histor
 
 ### Tech
 
-**Core:** C# · ASP.NET Core MVC · Entity Framework Core · SQL Server · T-SQL
+**Core:** C# · ASP.NET Core (MVC, Blazor) · Entity Framework Core · SQL Server · T-SQL · PostgreSQL · SignalR
 **Frontend:** JavaScript · Bootstrap · Razor · HTML/CSS · basic React
-**Ops:** Ubuntu Server · Nginx · systemd · Git · shell scripting
+**Ops:** Ubuntu Server · Nginx · systemd · Git · GitHub Actions · shell scripting
 **Currently learning:** Azure (App Service, Azure SQL), automated testing
 
 ---
@@ -49,4 +54,4 @@ I've taught introductory programming classes and I maintain several WordPress si
 
 ---
 
-📫 **[djordjeradovic94@gmail.com](mailto:djordjeradovic94@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/djordjeradovic) 
+📫 **[djordjeradovic94@gmail.com](mailto:djordjeradovic94@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/djordjeradovic)
