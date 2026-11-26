@@ -16,7 +16,7 @@ Serves **2,500+ students and 380+ professors**, managing **22,000+ scheduled eve
 `ASP.NET Core MVC` `EF Core` `SQL Server` `JavaScript`
 Source code is owned by my employer. This repository contains architecture notes, screenshots, and a walkthrough video.
 
-**[IT Service Desk & Asset Management](https://github.com/djole994/IT-Service-Desk)**, QR-based service desk for a university faculty
+**[IT Service Desk & Asset Management](https://github.com/djole994/ItServiceDesk-docs)**, QR-based service desk for a university faculty
 Staff scan the QR code on the wall and report a problem in **5–10 seconds, with no account or app**. Technicians work from a real-time dashboard, log phone calls in a few taps, and manage equipment, network-switch ports and IT storage in the same system. Abuse protection on the public form, optimistic concurrency, technician privacy by design, and deployments with automatic backup and rollback.
 `.NET 10` `Blazor` `EF Core` `PostgreSQL` `SignalR` `GitHub Actions`
 Production source is private. This repository contains architecture docs, screenshots, and anonymized code samples.
