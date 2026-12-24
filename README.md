@@ -1,61 +1,66 @@
 # Djordje Radović
 
-**Full-Stack .NET Developer:** ASP.NET Core, Blazor, EF Core, SQL Server & PostgreSQL, Linux deployment
-Based in Bosnia and Herzegovina (CET). Open to remote roles, part-time contracts, and freelance projects.
+**Full-Stack .NET Developer. I build the internal systems organizations run on every day.**
+
+Based in Bosnia and Herzegovina (CET) · Open to part-time contracts, freelance projects and remote roles
+
+**[Email me](mailto:djordjeradovic94@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/djordjeradovic)**
 
 ---
 
-I build and maintain production line-of-business systems end to end: database design, backend, frontend, deployment, and the support calls afterwards. Most of my work runs at a public university in Bosnia, where I'm the only developer on staff. That means I own everything: EF Core migrations, systemd units, CI/CD pipelines, and backup cron jobs. The systems I've built are used every day in higher education and healthcare, for scheduling, billing, bookkeeping, and IT support.
+I'm the only developer at a public university faculty, so I own the whole path: requirements, database, backend, frontend, deployment and the support calls afterwards. My systems are used daily in higher education and healthcare.
 
----
+### What I can help with
+
+- **Replacing spreadsheets and paper** with a web application people actually use
+- **Building business systems** for scheduling, billing, bookkeeping, service desks and reporting
+- **Connecting systems**: Google Calendar sync, and XML, TXT and Excel exports
+- **Taking over .NET applications**: new features, slow SQL queries, Linux deployment and backups
 
 ### Selected work
 
-**[E-Raspored](https://github.com/djole994/E-Raspored-docs)**, academic scheduling system
-Serves **2,500+ students and 380+ professors**, managing **22,000+ scheduled events**. Handles course scheduling, exam periods, room and instructor conflict detection, printable schedule views, and Google Calendar synchronization. Bilingual UI with a themeable design system.
-`ASP.NET Core MVC` `EF Core` `SQL Server` `JavaScript`
-Source code is owned by my employer. This repository contains architecture notes, screenshots, and a walkthrough video.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/djole994/ItServiceDesk-docs"><img src="https://raw.githubusercontent.com/djole994/ItServiceDesk-docs/main/images/Dashboard.png" alt="IT Service Desk: live technician dashboard"></a>
+      <h4><a href="https://github.com/djole994/ItServiceDesk-docs">IT Service Desk</a></h4>
+      <p>Staff scan a QR code and report a problem in seconds, <b>with no account or app</b>. Technicians work from a live dashboard.</p>
+      <p><code>.NET 10</code> <code>Blazor</code> <code>PostgreSQL</code> <code>SignalR</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/djole994/E-Raspored-docs"><img src="https://raw.githubusercontent.com/djole994/E-Raspored-docs/main/images/Rooms-occupancy.png" alt="E-Raspored: weekly room occupancy"></a>
+      <h4><a href="https://github.com/djole994/E-Raspored-docs">E-Raspored</a></h4>
+      <p>Academic scheduling for <b>2,500+ students and 380+ professors</b>: 22,000+ events, conflict detection and Google Calendar sync.</p>
+      <p><code>ASP.NET Core MVC</code> <code>EF Core</code> <code>SQL Server</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/djole994/LobbyCast-docs"><img src="https://raw.githubusercontent.com/djole994/LobbyCast-docs/main/images/portfolio/cover.png" alt="LobbyCast: digital signage platform"></a>
+      <h4><a href="https://github.com/djole994/LobbyCast-docs">LobbyCast</a></h4>
+      <p>Digital signage that shows schedules from <b>40 calendars</b> on lobby TVs, controlled live from one dashboard, with no PC attached.</p>
+      <p><code>.NET 10</code> <code>ASP.NET Core MVC</code> <code>SQL Server</code> <code>SignalR</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/djole994/DentalPay"><img src="https://raw.githubusercontent.com/djole994/DentalPay/main/images/portfolio/cover.png" alt="DentalPay: billing and invoicing system"></a>
+      <h4><a href="https://github.com/djole994/DentalPay">DentalPay</a></h4>
+      <p>Billing for a dental clinic: <b>5,000+ invoices a year</b>, insurance coverage rules and exports for the health insurance fund.</p>
+      <p><code>ASP.NET Core MVC</code> <code>EF Core</code> <code>SQL Server</code></p>
+    </td>
+  </tr>
+</table>
 
-**[IT Service Desk & Asset Management](https://github.com/djole994/ItServiceDesk-docs)**, QR-based service desk for a university faculty
-Staff scan the QR code on the wall and report a problem in **a few seconds, with no account or app**. Technicians work from a real-time dashboard, log phone calls in a few taps, and manage equipment, network-switch ports, and IT storage in the same system. Abuse protection on the public form, optimistic concurrency, technician privacy by design, and deployments with automatic backup and rollback.
-`.NET 10` `Blazor` `EF Core` `PostgreSQL` `SignalR` `GitHub Actions`
-Production source is private. This repository contains architecture docs, screenshots, and anonymized code samples.
+The production code is private because it belongs to employers and clients. These repositories contain architecture notes, screenshots and selected code samples or examples.
 
-**[LobbyCast](https://github.com/djole994/LobbyCast-docs)**, real-time digital signage for a university building
-Drives three TVs from **40 synchronized calendars**, running in the TVs' built-in browsers with no PC attached. Admins change slides, playlists, and announcements from a dashboard, SignalR pushes the changes to the screens instantly, and the screens go black automatically overnight.
-`.NET 10` `ASP.NET Core MVC` `EF Core` `SQL Server` `SignalR`
-
-**[DentalPay](https://github.com/djole994/DentalPay)**, billing and invoicing for a multi-chair dental clinic
-Processes **5,000+ invoices per year**. Insurance coverage rules, patient billing, reporting, and export pipelines to XML, TXT, and XLS for third-party systems.
-`ASP.NET Core` `EF Core` `SQL Server`
-
-**[Faculty Alumni Platform](https://github.com/djole994/Faculty-Alumni-Platform)**, alumni network for a medical faculty
-**500+ registered alumni**. Registration with admin approval, alumni profiles, jobs and events, and an interactive world map of graduates (OpenStreetMap geocoding with caching).
-`ASP.NET Core Web API` `React` `Vite` `EF Core` `SQL Server` `Leaflet`
-
-### Other production apps
-
-- **MedSaldo**, earnings and expense tracking for a specialist medical center. Replaced a manually maintained Google Sheet with a web app that reports earnings by doctor, room, day, month, and year. `ASP.NET Core MVC`
-- **Knjiženje**, double-entry bookkeeping for the faculty, with a chart of accounts, journal entries, general ledger, reports, data import/export, and print-ready documents. `ASP.NET Core MVC` `EF Core`
-- **EvidencijaIsplata**, staff payment records with employment-status snapshotting, so historical records stay accurate as staff contracts change. Deployed to Ubuntu with cookie-based auth, a systemd service, and automated backups. `ASP.NET Core MVC` `SQL Server on Linux` `systemd`
-
----
+**Also in production:** an alumni platform with 500+ members (React, ASP.NET Core Web API), double-entry bookkeeping, staff payment records, and earnings tracking for a medical center.
 
 ### Tech
 
-**Core:** C# · ASP.NET Core (MVC, Web API, Blazor) · Entity Framework Core · SignalR
-**Data:** SQL Server · T-SQL · PostgreSQL · MySQL
-**Frontend:** JavaScript · TypeScript · React (Vite) · Razor · Bootstrap · HTML/CSS
-**WordPress:** Divi · TranslatePress · multilingual sites
-**Ops:** Ubuntu Server · Nginx · systemd · Git · GitHub Actions · shell scripting · PowerShell
-**Currently learning:** Azure (App Service, Azure SQL), automated testing
+**Backend:** C#, ASP.NET Core (MVC, Web API, Blazor), EF Core, SignalR<br>
+**Data:** SQL Server, PostgreSQL, MySQL<br>
+**Frontend:** Razor, JavaScript, TypeScript, React, Bootstrap<br>
+**Operations:** Ubuntu Server, Nginx, systemd, GitHub Actions
 
 ---
 
-### Beyond code
-
-I've taught introductory programming classes. On the WordPress side, I built the [NurseNexus Journal](https://nursenexusjournal.com/) website end to end, and I'm building the faculty's new multilingual WordPress/Divi site. I like problems where the hard part isn't the framework, it's understanding what the people using the system actually need.
-
----
-
-📫 **[djordjeradovic94@gmail.com](mailto:djordjeradovic94@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/djordjeradovic)
+**Have a process that still runs on spreadsheets?** [Tell me about it](mailto:djordjeradovic94@gmail.com).
