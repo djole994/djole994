@@ -36,13 +36,9 @@ I'm the only developer at a public university faculty, so I own the whole path: 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/djole994/LobbyCast-docs"><img src="https://raw.githubusercontent.com/djole994/LobbyCast-docs/main/images/portfolio/cover.png" alt="LobbyCast: digital signage platform"></a>
-      <h4><a href="https://github.com/djole994/LobbyCast-docs">LobbyCast</a></h4>
-      <p>Digital signage that shows schedules from <b>40 calendars</b> on lobby TVs, controlled live from one dashboard, with no PC attached.</p>
-      <p><code>.NET 10</code> <code>ASP.NET Core MVC</code> <code>SQL Server</code> <code>SignalR</code></p>
+      <a href="https://github.com/djole994/DentalPay"><img src="https://raw.githubusercontent.com/djole994/DentalPay/main/images/portfolio/cover.png" alt="DentalPay: billing and invoicing system"></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/djole994/DentalPay"><img src="https://raw.githubusercontent.com/djole994/DentalPay/main/images/portfolio/cover.png" alt="DentalPay: billing and invoicing system"></a>
       <h4><a href="https://github.com/djole994/DentalPay">DentalPay</a></h4>
       <p>Billing for a dental clinic: <b>5,000+ invoices a year</b>, insurance coverage rules and exports for the health insurance fund.</p>
       <p><code>ASP.NET Core MVC</code> <code>EF Core</code> <code>SQL Server</code></p>
@@ -50,7 +46,7 @@ I'm the only developer at a public university faculty, so I own the whole path: 
   </tr>
 </table>
 
-The production code is private because it belongs to employers and clients. These repositories contain architecture notes, screenshots and selected code samples or examples.
+The production code is private because it belongs to employers and clients. These repositories contain architecture notes, screenshots and selected code samples.
 
 **Also in production:** an alumni platform with 500+ members (React, ASP.NET Core Web API), double-entry bookkeeping, staff payment records, and earnings tracking for a medical center.
 
